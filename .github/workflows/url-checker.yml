@@ -21,3 +21,5 @@ jobs:
           use-verbose-mode: 'yes'
           config-file: '.github/workflows/config/url-checker-config.json'
           folder-path: '.'
+          link check failed 
+[![URL Checker](https://github.com/OWASP/mastg/actions/workflows/url-checker.yml/badge.svg?branch=master&event=workflow_dispatch)](https://github.com/OWASP/mastg/actions/workflows/url-checker.yml)
